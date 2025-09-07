@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/DVC%20DEMO/MlOps-day-6/Day-6-Mlops-MLflow/mlruns/109500547103998053/3e96af95ce894c19b0af8e7c3732f869/artifacts
+end_time: 1757253703425
+entry_point_name: ''
+experiment_id: '109500547103998053'
+lifecycle_stage: active
+run_id: 3e96af95ce894c19b0af8e7c3732f869
+run_name: chill-stoat-536
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757253703301
+status: 3
+tags: []
+user_id: DATTA

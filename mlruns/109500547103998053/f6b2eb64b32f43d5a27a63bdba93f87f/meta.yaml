@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/DVC%20DEMO/MlOps-day-6/Day-6-Mlops-MLflow/mlruns/109500547103998053/f6b2eb64b32f43d5a27a63bdba93f87f/artifacts
+end_time: 1757253703540
+entry_point_name: ''
+experiment_id: '109500547103998053'
+lifecycle_stage: active
+run_id: f6b2eb64b32f43d5a27a63bdba93f87f
+run_name: rare-shoat-606
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757253703437
+status: 3
+tags: []
+user_id: DATTA

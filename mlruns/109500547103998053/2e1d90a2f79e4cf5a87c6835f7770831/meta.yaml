@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/DVC%20DEMO/MlOps-day-6/Day-6-Mlops-MLflow/mlruns/109500547103998053/2e1d90a2f79e4cf5a87c6835f7770831/artifacts
+end_time: 1757253703770
+entry_point_name: ''
+experiment_id: '109500547103998053'
+lifecycle_stage: active
+run_id: 2e1d90a2f79e4cf5a87c6835f7770831
+run_name: nervous-fly-332
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757253703663
+status: 3
+tags: []
+user_id: DATTA

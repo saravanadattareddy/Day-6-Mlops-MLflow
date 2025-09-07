@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/DVC%20DEMO/MlOps-day-6/Day-6-Mlops-MLflow/mlruns/109500547103998053/0ff76cf62cc34299aef057c71163b025/artifacts
+end_time: 1757253702622
+entry_point_name: ''
+experiment_id: '109500547103998053'
+lifecycle_stage: active
+run_id: 0ff76cf62cc34299aef057c71163b025
+run_name: masked-shad-335
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757253702208
+status: 3
+tags: []
+user_id: DATTA

@@ -1,0 +1,6 @@
+artifact_location: file:///C:/DVC%20DEMO/MlOps-day-6/Day-6-Mlops-MLflow/mlruns/109500547103998053
+creation_time: 1757253686509
+experiment_id: '109500547103998053'
+last_update_time: 1757253686509
+lifecycle_stage: active
+name: breast-cancer-rf-hp

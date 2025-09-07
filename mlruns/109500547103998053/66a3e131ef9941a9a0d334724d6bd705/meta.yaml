@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/DVC%20DEMO/MlOps-day-6/Day-6-Mlops-MLflow/mlruns/109500547103998053/66a3e131ef9941a9a0d334724d6bd705/artifacts
+end_time: 1757253703180
+entry_point_name: ''
+experiment_id: '109500547103998053'
+lifecycle_stage: active
+run_id: 66a3e131ef9941a9a0d334724d6bd705
+run_name: calm-kite-45
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757253703068
+status: 3
+tags: []
+user_id: DATTA

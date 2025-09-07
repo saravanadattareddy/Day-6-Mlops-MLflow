@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/113696354545777451/e5a62031a02c4ad7aeb47c0d51cf9914/artifacts
+end_time: 1757253026430
+entry_point_name: ''
+experiment_id: '113696354545777451'
+lifecycle_stage: active
+run_id: e5a62031a02c4ad7aeb47c0d51cf9914
+run_name: burly-yak-129
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757253013139
+status: 3
+tags: []
+user_id: DATTA

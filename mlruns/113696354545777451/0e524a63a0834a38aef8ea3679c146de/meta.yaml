@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/113696354545777451/0e524a63a0834a38aef8ea3679c146de/artifacts
+end_time: 1757249545024
+entry_point_name: ''
+experiment_id: '113696354545777451'
+lifecycle_stage: active
+run_id: 0e524a63a0834a38aef8ea3679c146de
+run_name: angry-sponge-740
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757249532954
+status: 3
+tags: []
+user_id: DATTA

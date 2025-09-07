@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/DVC%20DEMO/MlOps-day-6/Day-6-Mlops-MLflow/mlruns/109500547103998053/6b89e4c04c4244bdb24b87dca3cf3be2/artifacts
+end_time: 1757253703884
+entry_point_name: ''
+experiment_id: '109500547103998053'
+lifecycle_stage: active
+run_id: 6b89e4c04c4244bdb24b87dca3cf3be2
+run_name: crawling-swan-61
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757253703780
+status: 3
+tags: []
+user_id: DATTA

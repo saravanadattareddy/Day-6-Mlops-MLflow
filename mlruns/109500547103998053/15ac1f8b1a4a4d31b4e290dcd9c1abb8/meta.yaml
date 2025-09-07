@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/DVC%20DEMO/MlOps-day-6/Day-6-Mlops-MLflow/mlruns/109500547103998053/15ac1f8b1a4a4d31b4e290dcd9c1abb8/artifacts
+end_time: 1757253703653
+entry_point_name: ''
+experiment_id: '109500547103998053'
+lifecycle_stage: active
+run_id: 15ac1f8b1a4a4d31b4e290dcd9c1abb8
+run_name: abundant-carp-668
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757253703551
+status: 3
+tags: []
+user_id: DATTA

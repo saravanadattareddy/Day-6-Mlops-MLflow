@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/DVC%20DEMO/MlOps-day-6/Day-6-Mlops-MLflow/mlruns/109500547103998053/1e62206d170c4093a95282c99952ddbd/artifacts
+end_time: 1757253702829
+entry_point_name: ''
+experiment_id: '109500547103998053'
+lifecycle_stage: active
+run_id: 1e62206d170c4093a95282c99952ddbd
+run_name: magnificent-cub-559
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757253702639
+status: 3
+tags: []
+user_id: DATTA
